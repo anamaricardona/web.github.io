@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ana María Cardona — Contadora Pública</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --accent1:#7c3aed; --accent2:#06b6d4; --muted:#555;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      background:#fff; color:#222; line-height:1.6;
+    }
+    header{
+      background:linear-gradient(90deg,var(--accent1),var(--accent2));
+      padding:16px 32px;color:white;display:flex;justify-content:space-between;align-items:center;
+    }
+    header h1{font-size:20px}
+    nav a{margin:0 12px;color:white;text-decoration:none;font-weight:600;}
+    nav a:hover{text-decoration:underline}
+
+    .container{max-width:1100px;margin:32px auto;padding:0 20px}
+    .section{margin-bottom:36px}
+    .section h2{font-size:24px;margin-bottom:14px;color:var(--accent1)}
+    .bio{font-size:16px;color:#333}
+
+    .card{background:#fafafa;border:1px solid #eee;border-radius:10px;padding:20px;box-shadow:0 2px 6px rgba(0,0,0,0.05)}
+    .skills{display:flex;flex-wrap:wrap;gap:10px}
+    .skill{background:linear-gradient(90deg, rgba(124,58,237,0.1), rgba(6,182,212,0.1));padding:8px 12px;border-radius:8px;font-size:14px;color:#333}
+
+    .about-wrapper{display:flex;flex-wrap:wrap;align-items:center;gap:24px}
+    .about-wrapper img{width:160px;height:160px;border-radius:50%;object-fit:cover;box-shadow:0 4px 12px rgba(0,0,0,0.1)}
+    .about-wrapper div{flex:1}
+
+    .btn-download{display:inline-block;margin-top:16px;padding:10px 18px;background:linear-gradient(90deg,var(--accent1),var(--accent2));color:white;font-weight:600;border-radius:8px;text-decoration:none;transition:0.3s}
+    .btn-download:hover{opacity:0.9}
+
+    footer{margin:40px 0;text-align:center;font-size:14px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ana María Cardona</h1>
+    <nav>
+      <a href="#acerca">Acerca de mí</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <section id="acerca" class="section card">
+      <h2>Acerca de mí</h2>
+      <div class="about-wrapper">
+        <img src="Ana.png" alt="Foto de Ana María Cardona" />
+        <div>
+          <p class="bio">Soy Contadora Pública con 15 años de Experiencia, Especialista certificada en Normas Internacionales de Información Financiera (NIIF), siempre me he destacado por ser una persona honesta, responsable, recursiva, con actitud de servicio, dedicación, apasionada por estudiar, investigar y aprender.</p>
+          <p class="bio">Puedo trabajar en equipo y bajo presión. Me gusta ser innovadora y creativa. Soy responsable en el manejo de la información, con capacidad de liderazgo y enfoque hacia el logro de objetivos.</p>
+          <a href="CV_AnaMariaCardona.pdf" class="btn-download" download="CV_AnaMariaCardona.pdf">📄 Descargar CV</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios" class="section card">
+      <h2>Servicios</h2>
+      <ul>
+        <li>Asesoría contable, financiera y tributaria.</li>
+        <li>Implementación y capacitación en NIIF.</li>
+        <li>Elaboración de declaraciones tributarias.</li>
+        <li>Formación y capacitación en contabilidad y finanzas.</li>
+      </ul>
+    </section>
+
+    <section id="contacto" class="section card">
+      <h2>Contacto</h2>
+      <p>Email: <a href="mailto:anazapata765@gmail.com">anazapata765@gmail.com</a></p>
+      <p>Tel: 311 719 9328</p>
+      <p>Ubicación: Medellín, Colombia</p>
+    </section>
+  </div>
+
+  <footer>
+    © 2025 Ana María Cardona — Todos los derechos reservados
+  </footer>
+</body>
+</html>
